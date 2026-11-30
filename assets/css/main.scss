@@ -1,0 +1,20 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+/* Local additions. The file above this line is the theme's own main.scss, copied so these can follow it. */
+
+/* A bare URL in running text (the theory's bibliography is full of them) has no place to break,
+   and on a phone it pushes the page wider than the screen. Let running text break anywhere when
+   it must. Table cells are left alone, or narrow columns split ordinary words mid-word. */
+.page__content p,
+.page__content li,
+.page__content blockquote {
+  overflow-wrap: anywhere;
+}

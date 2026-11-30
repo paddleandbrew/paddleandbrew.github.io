@@ -8,6 +8,8 @@ main:
     url: /projects/
   - title: "Apps"
     url: /apps/
+  - title: "Theory"
+    url: /theory/
   - title: "Notes"
     url: /notes/
   - title: "About"
@@ -16,3 +18,36 @@ main:
     url: https://paddleandbrew.us
   - title: "Instagram"
     url: https://www.instagram.com/paddleandbrew/
+
+# Sidebar for the theory chapters (sidebar: nav: theory in each page's front matter).
+theory:
+  - title: "Extraction theory"
+    children:
+      - title: "Overview"
+        url: /theory/
+      - title: "1 · What a theory of pour-over must explain"
+        url: /theory/01-what-a-theory-must-explain/
+      - title: "2 · The particle"
+        url: /theory/02-the-particle/
+      - title: "3 · The bed"
+        url: /theory/03-the-bed/
+      - title: "4 · Transport: displacement, fines, agitation, gas — and the four regimes"
+        url: /theory/04-transport/
+      - title: "5 · Brewer geometry: where the sinks are"
+        url: /theory/05-brewer-geometry/
+      - title: "6 · A brewer derived from the model: PFB-1"
+        url: /theory/06-brewer-design/
+      - title: "7 · The unified theory"
+        url: /theory/07-unified-theory/
+      - title: "8 · The folklore audit"
+        url: /theory/08-folklore-scorecard/
+      - title: "9 · Case studies: 4:6, and phase-ratio acidity control"
+        url: /theory/09-case-study-46/
+      - title: "10 · The control map: getting the cup you want"
+        url: /theory/10-control-map/
+      - title: "11 · The experimental program"
+        url: /theory/11-experimental-program/
+      - title: "12 · Where the model is weakest"
+        url: /theory/12-open-weaknesses/
+      - title: "13 · Bibliography"
+        url: /theory/13-bibliography/

@@ -32,6 +32,10 @@ single predicted extraction yield from a model this coarse would be false
 precision. So predictions are sampled across the parameters the model is least
 sure about and reported as an interval.
 
+The physics it solves is documented chapter by chapter in
+[A Physical Theory of Pour-Over Extraction and Brewer Geometry]({{ '/theory/' | relative_url }}),
+including where the model is weakest and the experiments that would test it.
+
 ## Calibrating it against your own brews
 
 Out of the box the bands are wide, because the priors are wide. The **Log brew**
