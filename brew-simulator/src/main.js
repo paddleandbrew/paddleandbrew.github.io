@@ -37,6 +37,10 @@ const SCREENS = {
 
 const NAV = [['/setup', 'Setup'], ['/simulate', 'Simulate'], ['/recipe-search', 'Recipe search'], ['/calibrate', 'Calibrate'], ['/experiments', 'Experiments'], ['/profiles', 'Profiles'], ['/workspaces', 'Workspaces'], ['/bench', 'Bench']];
 
+// The written theory the model implements, published beside the app on the research site. Absolute,
+// so the link also works from a release archive served somewhere else.
+const THEORY_URL = 'https://paddleandbrew.github.io/theory/';
+
 const app = document.getElementById('app');
 const engine = new Engine();
 const db = new Db(makeStore());
@@ -128,7 +132,7 @@ function headerTpl(path) {
   const desc = inp ? `${inp.brewer.name} · ${inp.recipe.dose_g.toFixed(1)} g : ${inp.recipe.pours[inp.recipe.pours.length - 1].water_to_g.toFixed(0)} g · ${Math.round(inp.temperature.t0 ?? (inp.temperature.points ? inp.temperature.points[0][1] : 93))} °C` : '';
   const sim = path === '/cutaway' ? '/simulate' : path;
   return html`<div class="row hdr-left"><a href="#/quick" class="brand">Brew Simulator</a>
-    <nav>${NAV.map(([p, l]) => html`<a href="#${p}" class=${sim === p ? 'on' : ''}>${l}</a>`)}</nav>
+    <nav>${NAV.map(([p, l]) => html`<a href="#${p}" class=${sim === p ? 'on' : ''}>${l}</a>`)}<a href=${THEORY_URL} target="_blank" rel="noopener" data-theory title="The written theory this model implements">Theory ↗</a></nav>
     ${path === '/simulate' ? html`<a href="#/cutaway" class="btn hide-phone" style="height:36px">Open cutaway</a>` : ''}</div>
     <div class="right"><span class="desc">${desc}</span><a href="#/workspaces" class="pill dark" data-workspace title="Current workspace">${db.workspace()?.name || 'Workspace'}</a>${db.settings.sampleData ? html`<span class="pill">Sample data</span>` : ''}<span class="pill">Tier ${inp ? inp.tier : '–'} inputs</span></div>`;
 }
@@ -143,7 +147,7 @@ function introTpl(path, isFlow) {
 function footerTpl() {
   const i = engine.info || {};
   const cfg = db.settings.configName;
-  return html`<span>Solver ${i.solver || ''} · ${i.params || 0} parameters · ${i.modules || 0} modules · config <b>${typeof cfg === 'string' ? cfg : cfg.name}</b> · storage ${db.store.kind()} · inference ${ctx.method === 'bayesian' ? 'Bayesian (?method=bayes)' : 'least squares (?method=ls)'}</span><span>Solid fill or line: solver state. Dashed or hatched: illustrative.</span>`;
+  return html`<span>Solver ${i.solver || ''} · ${i.params || 0} parameters · ${i.modules || 0} modules · config <b>${typeof cfg === 'string' ? cfg : cfg.name}</b> · storage ${db.store.kind()} · inference ${ctx.method === 'bayesian' ? 'Bayesian (?method=bayes)' : 'least squares (?method=ls)'} · <a href=${THEORY_URL} target="_blank" rel="noopener">theory and documentation</a></span><span>Solid fill or line: solver state. Dashed or hatched: illustrative.</span>`;
 }
 
 let currentPath = '/quick';

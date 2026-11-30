@@ -9,7 +9,7 @@
 //   anything else same-origin → cache first, network on a miss (and remembered)
 //   cross-origin (fonts)   → cache first with a background refresh; a miss falls back to the browser's own fonts
 
-const VERSION = 'ebd0ab5'.startsWith('__') ? 'dev' : 'ebd0ab5';
+const VERSION = 'a4804cf'.startsWith('__') ? 'dev' : 'a4804cf';
 const CACHE = `brew-simulator-${VERSION}`;
 
 // Every file the app needs before it has drawn anything. Relative to this worker's scope.

@@ -10,6 +10,7 @@ export const LAYERS = [
   { id: 'pools', label: 'Pools', long: 'Pool depletion', legend: ['0%', '100%'], unit: 'kinetic pool depleted' },
   { id: 'temp', label: 'Temp', long: 'Temperature', legend: ['60', '95 °C'], unit: '°C' },
   { id: 'perm', label: 'Perm.', long: 'Permeability', legend: ['low', 'high'], unit: 'relative to the fresh bed' },
+  { id: 'soak', label: 'Soak', long: 'Grounds soaked', legend: ['dry', 'soaked'], unit: 'of the water the grounds can absorb' },
 ];
 
 function cellColour(fr, layer, i, j) {
@@ -17,6 +18,7 @@ function cellColour(fr, layer, i, j) {
   if (sat < 0.03) return '#EDE3D2';
   switch (layer) {
     case 'pools': { const d = 1 - fr.cell('pool_kinetic', i, j, fr.cell('pool_single', i, j, 1)); return ramp(d); }
+    case 'soak': return tealRamp(fr.col('col_wetted', i, 1));
     case 'temp': { const t = fr.cell('temp_c', i, j, NaN); return isFinite(t) ? heatRamp((t - 60) / 35) : '#EDE3D2'; }
     case 'perm': { const k = fr.cell('perm_m2', i, j, NaN); const k0 = fr.run._k0 || (fr.run._k0 = new Frame(fr.run, 0).cell('perm_m2', 0, 0, k)); return tealRamp(0.5 + 0.5 * Math.log10((k / k0) || 1)); }
     default: { const c = fr.cell('liquor_conc', i, j, 0); return liquorColor(fr.tds(c)); }
@@ -28,7 +30,7 @@ export function legendColours(layer) {
   return Array.from({ length: n }, (_, k) => {
     const t = k / (n - 1);
     if (layer === 'temp') return heatRamp(t);
-    if (layer === 'perm') return tealRamp(t);
+    if (layer === 'perm' || layer === 'soak') return tealRamp(t);
     if (layer === 'pools') return ramp(t);
     return liquorColor(0.5 + 3.5 * t);
   });
@@ -142,7 +144,7 @@ export function profileView(run, k, inputs, opts = {}) {
   const label = (x, y, title, sub, anchor = 'start') => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600" fill="${INK}">${esc(title)}</text><text x="${x}" y="${y + 16}" text-anchor="${anchor}" font-family="IBM Plex Mono, monospace" font-size="12" fill="${MUTED}">${esc(sub)}</text>`;
   parts.push(label(4, 60, 'Head', `${f0(head * 1000)} mm`));
   const kPerm = fr.cell('perm_m2', 0, nz - 1, NaN);
-  parts.push(label(4, 110, `${['Settled bed', 'Slurried bed', 'Settled bed', 'Immersed bed'][fr.s('bed_state', 2)] || 'Bed'}`, isFinite(kPerm) ? `k ${kPerm.toExponential(1)} m²` : ''));
+  parts.push(label(4, 110, `${['Wetting bed', 'Slurried bed', 'Settled bed', 'Immersed bed'][fr.s('bed_state', 2)] || 'Bed'}`, isFinite(kPerm) ? `k ${kPerm.toExponential(1)} m²` : ''));
   const slurry = fr.s('slurry_depth_m', 0) * 1000;
   const shields = fr.s('shields_ratio', NaN);
   parts.push(label(W - 4, 60, `Slurry zone ${f0(slurry)} mm`, isFinite(shields) ? `Shields ${f1(shields)}× crit` : 'coupling off', 'end'));
@@ -150,7 +152,9 @@ export function profileView(run, k, inputs, opts = {}) {
   parts.push(label(W - 4, 110, 'Wall bypass', isFinite(byp) ? `${f0(byp * 100)}% of flow` : 'off', 'end'));
   const meanPf = isFinite(pf[0]) ? pf.reduce((a, b) => a + b, 0) / nc : NaN;
   parts.push(label(W - 4, 160, 'Fines at paper', isFinite(meanPf) ? `+${f0((meanPf - 1) * 100)}% resistance` : 'off', 'end'));
-  parts.push(label(4, 160, 'Retained', `${f0(fr.s('retained_water_kg', 0) * 1000)} g`));
+  // Of the water the bed is holding, the part inside the grounds never drains; the rest is in the pores.
+  const soaked = fr.s('absorbed_water_kg', NaN);
+  parts.push(label(4, 160, 'Retained', `${f0(fr.s('retained_water_kg', 0) * 1000)} g${isFinite(soaked) ? ` · ${f0(soaked * 1000)} g in grounds` : ''}`));
   // Legend for the layer
   const L = LAYERS.find((l) => l.id === layer) || LAYERS[0];
   const cols = legendColours(layer);
