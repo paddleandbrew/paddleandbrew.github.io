@@ -16,6 +16,7 @@ logging real brews and calibrating the model against them.
 
 [Open the simulator](/brew-simulator/){: .btn .btn--primary}
 [About the project]({{ '/projects/' | relative_url }}){: .btn .btn--inverse}
+[The theory behind it]({{ '/theory/' | relative_url }}){: .btn .btn--inverse}
 
 The app lives at [`/brew-simulator/`](/brew-simulator/) and is deployed straight
 from [paddleandbrew/brew-simulator](https://github.com/paddleandbrew/brew-simulator),

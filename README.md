@@ -21,6 +21,8 @@ published to GitHub Pages by `.github/workflows/pages.yml`.
 | `index.html`               | Home page (intro + recent posts)                                    |
 | `_pages/`                  | Standalone pages: projects, apps, about, notes, archives, 404       |
 | `_posts/`                  | Research notes and write-ups                                        |
+| `_pages/theory/`           | The extraction theory, one page per chapter, served under `/theory/` |
+| `theory/fig/`              | Its figures                                                         |
 | `_includes/`               | Local overrides of theme includes                                   |
 | `brew-simulator/`          | **Generated — do not edit.** See below.                             |
 
