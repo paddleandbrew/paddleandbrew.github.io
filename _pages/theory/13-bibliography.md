@@ -281,7 +281,7 @@ One hundred and two sources, grouped by type and evidence quality. Each entry no
 **[83] Hargarten, W. et al. (2020).** Swelling properties of roasted coffee particles. *J. Sci. Food Agric.* <https://scijournals.onlinelibrary.wiley.com/doi/10.1002/jsfa.10440>  
 → Single-particle microscopy of swelling rate and degree at 25 and 80 °C, following Spiro & Chong's observation that swelling is more pronounced hot. The basis of the swelling term in Ch. 3 §3.6.5.
 
-**[84] (2023).** Exploring the link between coffee matrix microstructure and flow properties using computer simulations and micro-CT. *Scientific Reports.* <https://www.nature.com/articles/s41598-023-42380-y>  
+**[84] Mo, C., Johnston, R., Navarini, L., Suggi Liverani, F. & Ellero, M. (2023).** Exploring the link between coffee matrix microstructure and flow properties using combined X-ray microtomography and smoothed particle hydrodynamics simulations. *Scientific Reports* 13:16374. <https://www.nature.com/articles/s41598-023-42380-y>  
 → SPH simulations of flow through reconstructed coffee microstructures; apparent permeability falls with pressure gradient even in a *rigid* bed (Forchheimer inertia); post-extraction micro-CT shows porosity decreasing from outlet toward inlet. Ch. 3 §3.4, §3.5.
 
 **[85] (2025).** Under pressure: poroelastic regulation of flow in espresso brewing. arXiv:2512.21528. <https://arxiv.org/pdf/2512.21528>  
@@ -299,7 +299,7 @@ One hundred and two sources, grouped by type and evidence quality. Each entry no
 **[89] (2018).** Determination of thermal properties of coffee beans at different degrees of roasting. *Coffee Science* 13(4):498–509. <https://coffeescience.ufla.br/index.php/Coffeescience/article/download/1491/PDF1491>  
 → Roasted-bean thermal diffusivity 1.4–3.4 × 10⁻⁷ m²/s, conductivity 0.10–0.15 W/m·K, specific heat 1.6–1.9 kJ/kg·K. Ch. 3 §3.6.2.
 
-**[90] (2025).** Dynamics of liquid infiltration into an espresso bed using time-resolved micro-computed tomography: insights from experiment and modeling. *Physics of Fluids* 37:013383. <https://pubs.aip.org/aip/pof/article/37/1/013383/3332668>  
+**[90] Foster, J., Lee, W., Moroney, K., Prjamkov, D., Salamon, M., Smith, A., Petrassem-de-Sousa, J. & Vynnycky, M. (2025).** Dynamics of liquid infiltration into an espresso bed using time-resolved micro-computed tomography: insights from experiment and modeling. *Physics of Fluids* 37:013383. <https://pubs.aip.org/aip/pof/article/37/1/013383/3332668>  
 → Infiltration is unsaturated — the liquid does not reach all of the bed at once — and this may explain reduced extraction at very fine grinds. Ch. 4 §4.4.3; the physical basis of pre-infusion.
 
 **[98] Mateus, Rouvet, Gumy & Liardon (2007).** Water in roasted and ground coffee during wetting, by calorimetry and microscopy. *J. Agric. Food Chem.* 55:2979. <https://doi.org/10.1021/jf062841g> (cited by DOI; title paraphrased)  
@@ -345,16 +345,35 @@ One hundred and two sources, grouped by type and evidence quality. Each entry no
 
 ---
 
+## Added in the literature check of November 2026
+
+**[103] Ellero, M. & Navarini, L. (2019).** Mesoscopic modelling and simulation of espresso coffee extraction. *J. Food Eng.* 263:181–194. <https://doi.org/10.1016/j.jfoodeng.2019.05.038>  
+→ A particle-based espresso model that takes migration of fine particles with the flow, and swelling, as inputs. Ch. 3 §3.4, Ch. 4 §4.2.2. Earlier versions of this document cited it under [53] by mistake. Bibliographic record checked; the quotation in the text has not been re-checked against the paper.
+
+**[104] Park, E., Young, M. & Mathijssen, A.J.T.M. (2025).** Pour-over coffee: mixing by a water jet impinging on a granular bed with avalanche dynamics. *Physics of Fluids* 37:043332. <https://doi.org/10.1063/5.0257924>  
+→ Laser-sheet imaging of a jet on a model granular bed under water: an avalanche cycle that mixes the bed "at various pour heights, even with a gentle pour-over jet"; with real grounds, extraction "can be tuned by prolonging the mixing time with slower but more effective pours". Read in abstract. Ch. 4 §4.3b.7, where it disagrees with this document's advice.
+
+**[105] Lee, W.T., Smith, A. & Arshad, A. (2023).** Uneven extraction in coffee brewing. *Physics of Fluids* 35:054110. <https://doi.org/10.1063/5.0138998> (arXiv:2206.12373)  
+→ A two-pathway model in which flow and dissolution amplify an initial porosity difference until one path is fully extracted; reproduces falling extraction below a critical grind size. Read in abstract. Ch. 7 §7.2, Channel C.
+
+**[106] Hofmann, T. & Schieberle, P. (2002).** Chemical interactions between odor-active thiols and melanoidins involved in the aroma staling of coffee beverages. *J. Agric. Food Chem.* 50:319–326. <https://doi.org/10.1021/jf010823n>  
+→ Melanoidins react with the thiols that carry roasty aroma. Bibliographic record only; not read. Ch. 7 §7.2, Channel E.
+
+**[107] Gigl, M., Hofmann, T. & Frank, O. (2021).** NMR-based studies on odorant–melanoidin interactions in coffee beverages. *J. Agric. Food Chem.* 69:15334–15344. <https://doi.org/10.1021/acs.jafc.1c06163>  
+→ Binding of individual odorants to coffee melanoidins followed by NMR. Bibliographic record only; not read. Ch. 7 §7.2, Channel E.
+
+---
+
 ## Source inventory
 
 | Type | Count |
 |---|---|
-| Peer-reviewed papers and reference texts | 55 |
+| Peer-reviewed papers and reference texts | 60 |
 | Theses, research programmes, standards | 7 |
 | Quantitative practitioner sources (measurements published) | 14 |
 | Manufacturer design statements | 9 |
 | Reviewer and forum sources | 17 |
-| **Total** | **102** |
+| **Total** | **107** |
 
 **Honest assessment of the evidence base.** Part I (extraction) rests on a solid peer-reviewed foundation, principally the UC Davis corpus and the Moroney/Cameron modelling lineage. Part II (geometry) rests on **one** peer-reviewed study [48][49], **one** quantitative practitioner dataset [35], and otherwise on manufacturer descriptions, reviewer observations and forum measurements — all tagged as such in the text. That asymmetry is the single biggest limitation of this document, and it is why Chapter 11 puts three instrumented geometry experiments (E15, E5, E14) early in the run order: the geometry chapter needs data of its own, and none of the three requires anything beyond a refractometer, a dye and a scale.
 {% endraw %}
