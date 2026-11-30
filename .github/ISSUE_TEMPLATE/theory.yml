@@ -1,0 +1,42 @@
+name: Theory — error, gap or question
+description: Report something wrong, unclear or missing in the extraction theory (alpha release).
+title: "[Theory] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reading the alpha. An automated assistant (Claude) reads every report first, replies
+        with an assessment, and proposes a fix as a pull request when it can; a person reviews every
+        change before it is published.
+  - type: input
+    id: page
+    attributes:
+      label: Page or chapter
+      description: Which page, and the section number if you have it.
+      placeholder: "Chapter 3 — The bed, §3.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Error in the physics, maths or a number
+        - Wrong or missing citation
+        - Unclear or contradictory explanation
+        - Typo, formatting, figure or broken link
+        - Question or suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Quote the sentence, equation or figure if you can, and say what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or suggested correction
+      description: A source, a derivation, a measurement, or the wording you would use. Optional.

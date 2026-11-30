@@ -7,3 +7,6 @@ _site/
 # Bundler
 /.bundle/
 /vendor/
+
+# Scratch files of the theory issue agent (.github/workflows/theory-issue-agent.yml)
+.agent/

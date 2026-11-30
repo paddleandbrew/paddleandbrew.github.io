@@ -18,3 +18,8 @@ search: false
 .page__content blockquote {
   overflow-wrap: anywhere;
 }
+
+/* The alpha-release notice above each theory chapter (_includes/theory-alpha-banner.html). */
+.theory-alpha {
+  margin-top: 0 !important;
+}

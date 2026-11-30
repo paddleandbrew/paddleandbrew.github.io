@@ -1,0 +1,13 @@
+{% comment %}
+  Alpha-release notice shown at the top of every theory page (see _layouts/theory.html).
+  It deliberately contains no heading, so it stays out of the page's table of contents.
+  The "report" link opens the theory issue form with the page already filled in.
+{% endcomment %}
+{% assign issues_url = "https://github.com/" | append: site.repository | append: "/issues" %}
+{% capture issue_page %}{{ page.title }} ({{ page.url }}){% endcapture %}
+<aside class="notice--warning theory-alpha" aria-label="Alpha release notice">
+  <p><strong>Alpha release.</strong> This theory is published early and is still being checked and
+  revised: expect errors, gaps and changes between visits. If something is wrong or unclear,
+  <a href="{{ issues_url }}/new?template=theory.yml&amp;page={{ issue_page | strip | url_encode }}">report it on GitHub</a>,
+  or see the <a href="{{ issues_url }}">open issues</a>.</p>
+</aside>
