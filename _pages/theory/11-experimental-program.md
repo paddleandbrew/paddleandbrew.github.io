@@ -103,7 +103,7 @@ These need no sensory panel and take roughly an afternoon each.
 
 *Why it matters.* Immersion removes every flow confound, so this gives you a **bean-, roast- and grinder-specific extractability map**. The difference in φ between roasts is a direct measurement of how much roasting opened the wall, and δ compared across burr sets is the cleanest grinder comparison available.
 
-**E3 — Second-wash test (bounds the partition tail)** *Tests: Chapter 12's superseded model*
+**E3 — Second-wash test (bounds the partition tail)** *Tests: the assumption that partition between grounds and liquor holds back little*
 
 *Protocol.* Immerse at 1:15 to plateau, drain fully, **weigh the retained liquor**. Re-immerse the spent grounds in fresh 94 °C water at 1:5 for 30 minutes. Measure TDS.
 
@@ -333,7 +333,7 @@ These need no sensory panel and take roughly an afternoon each.
 
 *Predicts.* Poured weight at first drip constant across rate, at 1–2 g/g. Hold-up plateauing near 2 g/g for blooms of 2.5× and above. Aired grounds drip later and hold slightly more (less trapped gas, so the front fills more on the way); re-wetted spent grounds, with no gas and no solubles, later still.
 
-*Fails if.* Poured weight at first drip **rises** with pour rate while the time stays put — the bed's conductance, not its storage, is the limit, and the bed is far less permeable than Chapter 3 assumes. Or it **falls** with pour rate — a slow soak is doing the work after all, and §4.1b.1 is wrong. Or nothing drips below 2.5 g/g — and v3.9 was right.
+*Fails if.* Poured weight at first drip **rises** with pour rate while the time stays put — the bed's conductance, not its storage, is the limit, and the bed is far less permeable than Chapter 3 assumes. Or it **falls** with pour rate — a slow soak is doing the work after all, and §4.1b.1 is wrong. Or nothing drips below 2.5 g/g — and the sponge picture was right after all.
 
 *Why it earned a place.* It costs an afternoon and two scales, it discriminates between three mechanisms with one plot, and as far as the literature search for §4.1b could find it would be the first published first-drip dataset for a gravity brewer.
 
@@ -349,9 +349,9 @@ The logic:
 - **E15, E5, E14** pin the geometry model's assumptions (bypass scaling, radial uniformity, wall leakiness as the controlling parameter). Also no panel.
 - **E4** characterizes fines transport, which E8, E9 and E13 all depend on.
 - **E13** settles the industry's loudest current argument and is one of the three falsification tests.
-- **E22** needs no refractometer and no panel, and it tests the one claim in this document that a reader's own scale has already contradicted.
+- **E22** needs no refractometer and no panel, and it tests the section of this document with the least measurement behind it.
 - **E20** is promoted next: it has a completed pilot with a falsified prediction, and its stranded-mass measurement is new. **E21** follows it directly because it resolves the variable E20's pilot did not control.
-- **E6** is the decisive test of the corrected bed-state theory.
+- **E6** is the decisive test of the bed-state theory.
 - Everything after is refinement and characterization.
 
 **Nothing before E13 requires a sensory panel.** That is deliberate: the instrumented experiments are cheap, fast, and more likely to change the model, and they also establish the matching (EY, turbidity) that makes the sensory experiments interpretable.
@@ -369,4 +369,4 @@ Three outcomes in this program would be publishable in the practitioner literatu
 
 ---
 
-[← 10 · The control map: getting the cup you want](/theory/10-control-map/) · [Contents](/theory/) · [12 · Model history and weaknesses →](/theory/12-model-history/)
+[← 10 · The control map: getting the cup you want](/theory/10-control-map/) · [Contents](/theory/) · [12 · Where the model is weakest →](/theory/12-open-weaknesses/)

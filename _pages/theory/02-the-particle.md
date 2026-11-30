@@ -25,7 +25,7 @@ Coffee is not a homogeneous solid with dissolved sugar in it. It is a cellular t
 
 So a coffee particle is a foam of ~30 µm gas-and-solute-filled chambers, separated by thick walls perforated only by ~30 nm holes. That geometry is the whole story: **a molecule inside an unbroken cell must pass through a 30 nm wall pore to escape, while a molecule in a cell the burr cut open is already in the bulk water.**
 
-**The wall is a reservoir, not a fence.** This is the point an earlier draft of this chapter missed, and it changes the model. The wall polysaccharides are not inert scaffolding around interesting contents; a large part of the interesting slow material *is* the wall. Nunes & Coimbra's characterization of the high-molecular-weight fraction of coffee brews shows that the galactomannans and arabinogalactans extracted into a cup come from the cell walls, that roasting depolymerizes and debranches them, that polysaccharides which are water-insoluble in the green bean become extractable after roasting, and that the galactomannan backbone acts as a "high molecular weight support" to which the brown melanoidin material is covalently attached — the molecular weight of that attached material rising with roast degree [75][76][77]. Mouthfeel, body, and a substantial share of the "roasty" bitterness therefore live in the wall matrix and enter the cup by **slow solubilization of the wall itself**, not by diffusion of dissolved contents out through it. That is a third release mechanism, distinct from washing and from diffusion, and it is governed by roast chemistry first and fracture second.
+**The wall is a reservoir, not a fence.** The wall polysaccharides are not inert scaffolding around interesting contents; a large part of the interesting slow material *is* the wall. Nunes & Coimbra's characterization of the high-molecular-weight fraction of coffee brews shows that the galactomannans and arabinogalactans extracted into a cup come from the cell walls, that roasting depolymerizes and debranches them, that polysaccharides which are water-insoluble in the green bean become extractable after roasting, and that the galactomannan backbone acts as a "high molecular weight support" to which the brown melanoidin material is covalently attached — the molecular weight of that attached material rising with roast degree [75][76][77]. Mouthfeel, body, and a substantial share of the "roasty" bitterness therefore live in the wall matrix and enter the cup by **slow solubilization of the wall itself**, not by diffusion of dissolved contents out through it. That is a third release mechanism, distinct from washing and from diffusion, and it is governed by roast chemistry first and fracture second.
 
 ---
 
@@ -46,13 +46,13 @@ From that structure, the soluble mass of a particle divides into populations wit
 | **Locked (insoluble)** | Wall material not depolymerized enough to dissolve at brew conditions | Nothing at any grind — released by **roast** only | never | No |
 | **Retained liquor** | Dissolved material sitting in water held in the wet grounds | Displacement by later water | depends on flow path | Chapter 4 |
 
-Three notes on this table, each a correction to v3.2 (documented in Chapter 12 §12.3d):
+Three notes on this table:
 
 - The fast pool is the **lumen contents** of opened cells — the small, already-dissolved material — not "everything in bean proportion." Wall-bound polymers in a fractured cell are exposed, not released; they still have to solubilize.
-- The single "locked" pool of v3.2 is really two pools with **different keys**. The size-excluded part is soluble and is what fracture releases — it is the part that produces Liang's grind-dependence at equilibrium (§2.6). The insoluble part is untouched by grinding and moves only with roast.
+- The "locked" material is really two pools with **different keys**. The size-excluded part is soluble and is what fracture releases — it is the part that produces Liang's grind-dependence at equilibrium (§2.6). The insoluble part is untouched by grinding and moves only with roast.
 - Roasting moves material *between* pools — insoluble → wall-matrix → kinetic — by cutting polymers into smaller pieces [75][76]. The pool boundaries are therefore roast-dependent, and the single φ fitted in §2.6 is a property of one roast, not of coffee.
 
-For the kinetics of small polar solutes — acids, caffeine, sugars — the simpler three-pool picture of v3.2 is exactly right and everything in §2.3–2.5 stands unchanged. The revision matters for **body, bitterness, and the roast axis**, which is where the wall-matrix pool does its work.
+For the kinetics of small polar solutes — acids, caffeine, sugars — a simpler three-pool picture (fast, kinetic, locked) is exactly right and is what §2.3–2.5 use. The finer division matters for **body, bitterness, and the roast axis**, which is where the wall-matrix pool does its work.
 
 ### The fractured shell, quantified
 
@@ -124,7 +124,7 @@ This also explains fact 10's surprise. The UC Davis panel could not discriminate
 
 ## 2.4 What agitation can and cannot do
 
-This is the argument an earlier version of this document got wrong by overstating. It needs care, because the correct answer is "it depends which pool you mean," and the two pools give opposite answers.
+This argument is easy to overstate. It needs care, because the correct answer is "it depends which pool you mean," and the two pools give opposite answers.
 
 ### 2.4.1 The question
 
@@ -231,13 +231,13 @@ The two things stirring does for a sugar crystal are worth separating, because o
 
 The second effect is the larger one, and it is the one that matters in coffee.
 
-**Now, which brewing situation is being described here?** This is the part the earlier draft left ambiguous, so let it be explicit:
+**Now, which brewing situation is being described here?** To be explicit:
 
 > **This subsection is about a percolation brewer — a pour-over — during the bloom, which is the one phase of a pour-over when there is no flow. It is not about immersion brewing, which gets its own treatment immediately below.**
 
 A bloom is a percolation brewer with the flow switched off. And with the flow off, the bed is hydrodynamically a very-low-ratio immersion — which is exactly why it belongs in the same argument as the sugar cup.
 
-**The water inventory at bloom.** This inventory has now been wrong twice, so it is given with its sources. Wetted, drained coffee holds about **2.5 g of liquid per gram of dry coffee** [1] — the measured retention. That total divides roughly as:
+**The water inventory at bloom.** Wetted, drained coffee holds about **2.5 g of liquid per gram of dry coffee** [1] — the measured retention. That total divides roughly as:
 
 | Where the liquid is | Approx. per gram of coffee | For a 20 g dose | Basis |
 |---|---|---|---|
@@ -245,11 +245,11 @@ A bloom is a percolation brewer with the flow switched off. And with the flow of
 | Between the particles (inter-particle voids, held by capillarity) | ~1.2 mL/g | ~24 g | by difference; no direct measurement exists |
 | **Total held by a drained bed** | **~2.5 mL/g** | **~50 g** | **[measured]** [1] |
 
-> **Correction (v3.10).** Version 3.1 quoted "0.7 mL of interstitial water per gram" as the whole inventory; v3.2 kept 0.7 as the intra-particle share and put the other 1.8 between the particles. Both had the split the wrong way round. A roasted particle is itself about half pore — total porosity 0.50–0.65, measured by pycnometry and porosimetry [97] — and grounds that have been vacuum-filtered and blotted still hold 1.3–1.7 mL/g. **Most of what a bed retains is inside the particles, not between them.** Chapter 12 §12.3k.
+> A roasted particle is itself about half pore — total porosity 0.50–0.65, measured by pycnometry and porosimetry [97] — and grounds that have been vacuum-filtered and blotted still hold 1.3–1.7 mL/g. **Most of what a bed retains is inside the particles, not between them.**
 
 ![Figure 2.5 — water inventory at bloom versus immersion](/theory/fig/ch2_fig5_water.png)
 
-Figure 2.5 shows why this matters. A conventional 2.5× bloom on 20 g of coffee is 50 g of water onto a bed that ends the brew holding 50 g. It is tempting to conclude that every drop is absorbed and nothing leaves, and earlier versions of this chapter did. That is not what happens: **the first drops fall well before the pour reaches 2.5×**, because water crosses the bed as a wetting front and reaches the paper before the storage behind it is full (Chapter 4 §4.1b). A few grams pass. But the flow is brief. Within seconds of the pour ending the head is gone, the bed is shallower than its own capillary fringe, and what remains — about 2 g/g — is held. For most of a 30–45 s bloom there is:
+Figure 2.5 shows why this matters. A conventional 2.5× bloom on 20 g of coffee is 50 g of water onto a bed that ends the brew holding 50 g. It is tempting to conclude that every drop is absorbed and nothing leaves. That is not what happens: **the first drops fall well before the pour reaches 2.5×**, because water crosses the bed as a wetting front and reaches the paper before the storage behind it is full (Chapter 4 §4.1b). A few grams pass. But the flow is brief. Within seconds of the pour ending the head is gone, the bed is shallower than its own capillary fringe, and what remains — about 2 g/g — is held. For most of a 30–45 s bloom there is:
 
 - **no free liquid** above the bed;
 - **no advection**, because the short pulse of flow has stopped;
@@ -261,7 +261,7 @@ So the only transport mechanism available to carry dissolved material away from 
 
 That is the mass-transfer case for stirring the bloom, and it is distinct from the wetting and degassing case usually given.
 
-**A note on the "8–10% TDS first drips" claim.** The earlier draft cited this loosely. It applies to a bloom that *exceeds* retention (a 3× bloom, the middle bar of Figure 2.5), or to the first liquid to leave the bed at the start of the second pour, which is displaced bloom liquor. A 2.5× bloom does drip — a few grams, the front's leading edge, at about the same concentration — but far less than a 3× one. The concentration estimate itself is sound: a fast pool of ~0.15 g/g dissolving into 50 g of water gives roughly 6% w/w, so first-out liquid in the 5–10% range is the right order.
+**A note on the "8–10% TDS first drips" claim.** It applies to a bloom that *exceeds* retention (a 3× bloom, the middle bar of Figure 2.5), or to the first liquid to leave the bed at the start of the second pour, which is displaced bloom liquor. A 2.5× bloom does drip — a few grams, the front's leading edge, at about the same concentration — but far less than a 3× one. The concentration estimate itself is sound: a fast pool of ~0.15 g/g dissolving into 50 g of water gives roughly 6% w/w, so first-out liquid in the 5–10% range is the right order.
 
 ### 2.4.6 The immersion case, separately
 
@@ -269,7 +269,7 @@ Immersion is a different geometry with the same conclusion. Here there *is* abun
 
 The empirical signature is unmissable: **unstirred immersions take 20–45 minutes to reach their plateau, while stirred ones get there far faster — and both reach the same plateau** [1]. That is the diagnostic form of the whole argument. Agitation changed the *approach*, not the *endpoint*, which is exactly what you expect if it acts on transport and not on the ceiling.
 
-### 2.4.7 The corrected rule
+### 2.4.7 The rule
 
 > **Agitation is a mass-transfer lever for the fast pool and wherever the liquid is stagnant. It is not a lever for the kinetic pool. And it never moves the fracture ceiling.**
 
@@ -281,7 +281,7 @@ Applied to the three phases of a real brew:
 | **Main pours** (percolation, flowing) | Advecting at 1–3 mm/s, Sh ≈ 8 already | Barely — the film is already thin | **High**: resuspends fines into the paper (Ch. 4 §4.2) |
 | **Immersion, steeping** | Free liquid but stratified | **Yes** — speeds the approach to the same plateau | None if there is no bed to disturb |
 
-Hence the practical rule, which the correction sharpens rather than reverses: **stir the bloom, never a flowing bed.**
+Hence the practical rule: **stir the bloom, never a flowing bed.**
 
 ## 2.5 What the local concentration does
 
@@ -315,7 +315,7 @@ So the picture is: a geometric factor of ~10 for everyone, plus a species-specif
 **Three things this explains at once.**
 
 1. **Why the "late" fraction is bitter and astringent** even though the responsible molecules are small enough to pass the wall pores freely. It is not solubility and not sequential release; it is retardation.
-2. **Why temperature accelerates extraction more than viscosity alone predicts.** Spiro & Selwood found caffeine rate constants rising **eightfold from 25.8 to 84.1 °C** [13], an apparent activation energy near 32 kJ/mol against about 17 kJ/mol for free-water diffusion (Stokes–Einstein, D ∝ T/μ). The excess is consistent with diffusion through a hydrated polymer network and with binding that weakens as temperature rises (adsorption is exothermic). It is a modest excess, not a dramatic one — an earlier estimate of ~60 kJ/mol drawn from Liang's time-to-plateau was an over-reading, since plateau time in an unstirred beaker is not a rate constant (Chapter 12 §12.3d).
+2. **Why temperature accelerates extraction more than viscosity alone predicts.** Spiro & Selwood found caffeine rate constants rising **eightfold from 25.8 to 84.1 °C** [13], an apparent activation energy near 32 kJ/mol against about 17 kJ/mol for free-water diffusion (Stokes–Einstein, D ∝ T/μ). The excess is consistent with diffusion through a hydrated polymer network and with binding that weakens as temperature rises (adsorption is exothermic). It is a modest excess, not a dramatic one: reading ~60 kJ/mol off Liang's time-to-plateau would be an over-reading, since plateau time in an unstirred beaker is not a rate constant.
 3. **Why temperature has no effect on the equilibrium.** Retardation slows the approach and leaves the endpoint alone — which is what Liang measured [1], and which a solubility-based story struggles to reproduce.
 
 **The prediction that follows** (experiment E18): extract at two temperatures and track *caffeine* against *total TDS* over time. Caffeine, weakly bound, should follow something close to Stokes–Einstein; the harsh-bitter fraction, strongly bound, should show a steeper temperature dependence. If the two track each other, retardation is not doing the work claimed here.
@@ -378,7 +378,7 @@ So darker roasts should show both faster kinetics and a higher ceiling — which
 
 ### Three consequences worth internalizing
 
-1. **Body is a roast-and-grinder phenomenon, in that order.** Body-giving material is wall-matrix material [75]. Fracture exposes it; roast determines how much of it is soluble at brew conditions. For a light roast the roast term dominates — which is why light roasts stay thin no matter how fine you grind, an observation a grind-only account cannot produce. v3.2 said "body is a grinder phenomenon"; that was half the mechanism.
+1. **Body is a roast-and-grinder phenomenon, in that order.** Body-giving material is wall-matrix material [75]. Fracture exposes it; roast determines how much of it is soluble at brew conditions. For a light roast the roast term dominates — which is why light roasts stay thin no matter how fine you grind, an observation a grind-only account cannot produce. "Body is a grinder phenomenon" is half the mechanism.
 2. **Time alone cannot over-extract a coarse coffee.** At fixed grind and roast, extraction saturates at the ceiling. Pushing contact time past the point where the kinetic pool is exhausted does nothing further; it is grinding finer that exposes new wall surface and releases size-excluded material, and that new material is disproportionately the polymeric, astringent kind.
 3. **"Over-extraction" needs re-defining.** It is not "too much time." It is "too many opened cells and too much retarded bitterant for the balance you want" — a grind, roast and uniformity statement.
 

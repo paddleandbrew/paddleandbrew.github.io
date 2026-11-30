@@ -176,9 +176,9 @@ The phases are real. Batali's fraction study is unambiguous: early output is mor
 
 Batali obtained different profiles by *switching collection vessels* and analysing fractions separately. That is a fractionation experiment. This recipe collects everything, so the fraction structure cancels in the sum. The only routes left for pour distribution to reach the cup are Channels B, C, D and E (Chapter 7 §7.2) — not "phases."
 
-### 9.8.4 What the model says actually happens — corrected against a trial
+### 9.8.4 What the model says actually happens — checked against a trial
 
-> **Note on provenance.** The first version of this section (v3.7) predicted a net of **+0.5 EY points** for the back-loaded recipe, i.e. that it would be *less* sour. A reader then brewed both 15 g recipes and reported: the back-loaded cup drew down slower, left visibly more fines on the bed surface and stranded on the filter walls, tasted more astringent and bitter, and — measured — **came in at the same TDS, 1.51%, as the front-loaded cup.** That trial falsified the prediction's sign and exposed a variable the analysis did not contain. What follows is the corrected account. The original is kept in Chapter 12 §12.3i.
+> **Note on provenance.** A first analysis, counting pour volumes only, predicted a net of **+0.5 EY points** for the back-loaded recipe, i.e. that it would be *less* sour. Both 15 g recipes were then brewed, with this result: the back-loaded cup drew down slower, left visibly more fines on the bed surface and stranded on the filter walls, tasted more astringent and bitter, and — measured — **came in at the same TDS, 1.51%, as the front-loaded cup.** The trial contradicted that prediction's sign and exposed a variable the volume-only analysis did not contain. What follows is the account that includes it.
 
 **The variable that was missing: the depth of the standing column during the final drawdown.**
 
@@ -245,7 +245,7 @@ All three are consequences of one cause. And note what the observed sensory outc
 
 That qualification is now carried in Chapter 1 §1.3 and Chapter 7 §7.2 under Channel E.
 
-**And it corrects a real omission.** The v3.7 analysis treated a pour schedule as a sequence of water volumes. It is also a sequence of *column depths*, and column depth drives compaction, settling time and wall stranding — none of which appeared in the original mechanism table. The general lesson: **in a cone, the final phase's volume is a head specification, and head is the variable the geometry chapter identifies as the cone's weak point** (Chapter 5 §5.2–5.3).
+**And it fills a real gap.** A volume-only analysis treats a pour schedule as a sequence of water volumes. It is also a sequence of *column depths*, and column depth drives compaction, settling time and wall stranding — none of which appears in a mechanism table built from volumes. The general lesson: **in a cone, the final phase's volume is a head specification, and head is the variable the geometry chapter identifies as the cone's weak point** (Chapter 5 §5.2–5.3).
 
 ### 9.8.5 Where the post is accidentally right
 

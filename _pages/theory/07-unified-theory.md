@@ -161,11 +161,11 @@ The distinction is real. The mechanism is not the intuitive one, and it is now f
 
 1. **Colloid transport (E).** Disturbance resuspends captured fines, which reach the paper and the cup — the stall, raised turbidity, colloid-borne astringency. Largest sensory effect; visible in the flow curve.
 2. **Displacement (D).** Settled plug flow at Pe ≈ 30 washes pore liquor out efficiently; churning dilutes it. Up to ~2 EY points in low-ratio or short brews; ~0.5 in a normal 1:15 pour-over.
-3. **Cake integrity (C, via Chapter 3 §3.5).** A flowing bed is a cake compacted by ~37× its own weight. Disturbing it breaks and re-forms the cake in a denser, less uniform configuration. New in v3.4; derived, with E19 as the test.
+3. **Cake integrity (C, via Chapter 3 §3.5).** A flowing bed is a cake compacted by ~37× its own weight. Disturbing it breaks and re-forms the cake in a denser, less uniform configuration. Derived, with E19 as the test.
 4. **Contact uniformity (C).** Channeling and bypass widen the per-particle contact-time distribution, compounding the width already present from the PSD.
 5. **Thermal (F).** Churned columns lose heat faster.
 
-And what bed state does **not** do: change which compounds are extracted. Chapter 2 §2.5 shows the bulk concentration is a 5–10% correction on the kinetic pool's driving force; Chapter 12 records that the compound-selectivity version of this hypothesis was falsified by Liang's ratio-flat equilibrium data and is bounded at **≤ ~1 EY point** [1].
+And what bed state does **not** do: change which compounds are extracted. Chapter 2 §2.5 shows the bulk concentration is a 5–10% correction on the kinetic pool's driving force; the compound-selectivity version of this hypothesis is ruled out by Liang's ratio-flat equilibrium data and is bounded at **≤ ~1 EY point** [1].
 
 > **Bed state and brewer geometry control what reaches the cup — fines, colloids, retained liquor — and how evenly the kinetic pool is emptied. They do not change which compounds are extracted. The largest lever on composition is roast, then the grinder; the largest lever on uniformity is the sink geometry; the largest lever on mean extraction is contact time and grind size.**
 
@@ -194,7 +194,7 @@ All four differences run through EY, uniformity and colloid load. **None require
 1. **A significant triangle-test result at matched EY and matched turbidity** in E6 (settled vs churned), E13 (Neo vs classic vs Alpha), E17 (PFB-1 vs V60) or E20 (phase ratio). Any of these would show geometry or technique acting through something other than the six channels. **Both conditions are required**: the Chapter 9 §9.8 trial separated two cups at matched TDS and EY, but with turbidity and stranded dose visibly unmatched, which is Channel E behaving exactly as specified rather than a failure.
 2. **Grind-independent equilibrium extraction in E2.** The fracture ceiling is the load-bearing explanation for Channel A; if immersion E does not rise with fineness at equilibrium on your beans, Chapter 2 §2.6 is wrong.
 3. **φ independent of roast in E2.** The wall-matrix pool would then not be doing what Chapter 2 §2.2 claims.
-4. **Several EY points of new material in the second wash (E3).** Would resurrect the partition-tail model buried in Chapter 12.
+4. **Several EY points of new material in the second wash (E3).** Would mean a large pool of material is held back by partition between grounds and liquor, which the model assumes is small.
 5. **Bypass not scaling as h² in E15.** The whole of Chapter 5 §5.3 rests on that scaling.
 6. **No radial extraction gradient in a leaky cone under head in E5.** Would falsify the parallel-column model and most of the geometry chapter.
 7. **Caffeine and total-solubles rate constants with the same temperature dependence in E18.** Retardation would then not be doing the work claimed for the late-bitter fraction.

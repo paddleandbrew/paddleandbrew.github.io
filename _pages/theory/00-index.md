@@ -9,9 +9,9 @@ sidebar:
   nav: theory
 ---
 {% raw %}
-## Chaptered edition — Paddle & Brew research note, v3.10, 30 November 2026
+## Paddle & Brew research note, 30 November 2026
 
-This is the chaptered expansion of the v3 consolidated report. Each chapter is now a standalone page that explains its concepts rather than gesturing at them: where v3 said "Biot number ≫ 1," this edition derives the Biot number, gives its numerical value for coffee, and explains what each limit physically means.
+Each chapter is a standalone page that explains its concepts rather than gesturing at them: where a summary would say "Biot number ≫ 1," this derives the Biot number, gives its numerical value for coffee, and explains what each limit physically means.
 
 ### Reading order
 
@@ -25,10 +25,10 @@ This is the chaptered expansion of the v3 consolidated report. Each chapter is n
 | [06](/theory/06-brewer-design/) | A derived brewer | PFB-1: objectives, sizing rules, proofs, prototype, falsification tests |
 | [07](/theory/07-unified-theory/) | The theory | The master statement with every clause anchored; six channels with what to measure; channels × regimes; the bed-state hypothesis in final form; eight failure conditions |
 | [08](/theory/08-folklore-scorecard/) | Folklore audit | Forty claims, each with a mechanism and a verdict |
-| [09](/theory/09-case-study-46/) | Case studies | **A:** 4:6 — why a well-tested method works and what its explanation gets wrong. **B:** a phase-ratio acidity recipe — the model's prediction, a reader's trial that falsified it, the column-depth mechanism that replaced it, and why two cups at the same TDS are not the same brew |
+| [09](/theory/09-case-study-46/) | Case studies | **A:** 4:6 — why a well-tested method works and what its explanation gets wrong. **B:** a phase-ratio acidity recipe — what a trial showed, the column-depth mechanism that explains it, and why two cups at the same TDS are not the same brew |
 | [10](/theory/10-control-map/) | Control map | Cup targets → channels → actions; protocols per brewer class |
 | [11](/theory/11-experimental-program/) | Experiments | SOPs, statistics, E1–E17 in full, run order |
-| [12](/theory/12-model-history/) | Model history & weaknesses | What was wrong in v1 and v2, what is still fragile |
+| [12](/theory/12-open-weaknesses/) | Where the model is weakest | The assumptions most likely to be wrong, and the experiment that tests each |
 | [13](/theory/13-bibliography/) | Bibliography | 102 sources, grouped, with what each one contributes |
 
 ### Conventions used throughout
@@ -57,12 +57,12 @@ This is the chaptered expansion of the v3 consolidated report. Each chapter is n
 | E, E_max | extraction yield, maximum soluble fraction | 0.20, 0.30 |
 | EY | extraction yield in percent | 18–26% |
 
-**A note on what this document is.** It is a model with a test plan, not a set of conclusions. The parts marked [measured] are as reliable as their sources; the parts marked [derived] are only as good as the parameters, which are stated everywhere so they can be checked; the parts marked [conjecture] are there to be knocked down. Chapter 12 lists what was already knocked down in two previous versions.
+**A note on what this document is.** It is a model with a test plan, not a set of conclusions. The parts marked [measured] are as reliable as their sources; the parts marked [derived] are only as good as the parameters, which are stated everywhere so they can be checked; the parts marked [conjecture] are there to be knocked down. Chapter 12 lists the parts most likely to be next.
 
 
 ### The model that runs it
 
-The [Brew Simulator](/brew-simulator/) implements the bed, transport and particle physics of chapters 2 to 5 as a column model you can run in the browser. Where the two disagree, chapter 12 says which was wrong.
+The [Brew Simulator](/brew-simulator/) implements the bed, transport and particle physics of chapters 2 to 5 as a column model you can run in the browser.
 {% endraw %}
 
 ---

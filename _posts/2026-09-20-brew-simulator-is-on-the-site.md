@@ -34,8 +34,7 @@ sure about and reported as an interval.
 
 The physics it solves is documented chapter by chapter in
 [A Physical Theory of Pour-Over Extraction and Brewer Geometry]({{ '/theory/' | relative_url }}),
-including what the model has got wrong so far and the experiments that would
-test it.
+including where the model is weakest and the experiments that would test it.
 
 ## Calibrating it against your own brews
 

@@ -38,7 +38,7 @@ What is in it:
 The physics behind it is written up in full as
 [A Physical Theory of Pour-Over Extraction and Brewer Geometry]({{ '/theory/' | relative_url }}):
 thirteen chapters from the single particle to the brewer, with every claim tagged
-measured, derived or conjecture, and a chapter on what earlier versions got wrong.
+measured, derived or conjecture, and a chapter on where the model is weakest.
 The simulator's wetting and bloom model follows
 [chapter 4, section 4.1b]({{ '/theory/04-transport/' | relative_url }}#41b-wetting-how-water-enters-a-dry-bed).
 

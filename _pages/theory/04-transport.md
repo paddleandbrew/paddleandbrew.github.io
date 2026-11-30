@@ -79,7 +79,7 @@ The settled bed wins, and the margin grows with both Pe and the number of volume
 
 ## 4.1b Wetting: how water enters a dry bed
 
-Sections 4.1 and 4.4 describe a bed that is already wet. This one describes the few seconds in which it becomes so, because that is where earlier versions of this document made a claim a kitchen scale can refute: that a 2.5× bloom is wholly absorbed and nothing drips. It does drip, and the reason is worth setting out, because it is not the reason usually given.
+Sections 4.1 and 4.4 describe a bed that is already wet. This one describes the few seconds in which it becomes so, because it is where a common belief meets a claim a kitchen scale can refute: that a 2.5× bloom is wholly absorbed and nothing drips. It does drip, and the reason is worth setting out, because it is not the reason usually given.
 
 ### 4.1b.1 The question is not "how long does coffee take to soak"
 
@@ -197,7 +197,7 @@ Spiro & Page tested the film question directly: the extraction rate from coffee-
 
 ## 4.3b Water delivery: pour rate, stream character, and head
 
-A recipe says "add 135 g." It does not say over how many seconds, from what height, or through what. Those three omissions turn out to be two independent physical variables, and between them they decide most of what Chapter 9's trial observed. This section was added after that trial (Chapter 12 §12.3j); it is the transport chapter's largest omission and it is corrected here with the physics that was always available [94].
+A recipe says "add 135 g." It does not say over how many seconds, from what height, or through what. Those three omissions turn out to be two independent physical variables, and between them they decide most of what Chapter 9's trial observed. The physics is in the kettle-stream literature [94].
 
 ### 4.3b.1 The first knob: pour rate sets the head
 

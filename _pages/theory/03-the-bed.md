@@ -42,7 +42,7 @@ The interstitial velocity — the speed a water parcel actually moves — is v =
 
 So **gravity pour-over beds sit at k ≈ 1–2 × 10⁻¹¹ m².** Interstitial velocity v = u/ε ≈ 1.5 mm/s, so **a water parcel crosses a 3 cm bed in about 20 seconds** (range 10–60 s across normal grinds and heads).
 
-> **Correction notice.** Version 2 of this document stated k ≈ 10⁻¹⁴–10⁻¹³ m² for pour-over beds and attributed it to Corrochano et al. That was a back-calculation error of three orders of magnitude, and it also misapplied the source: Corrochano's 2.6 × 10⁻¹⁴ to 3.4 × 10⁻¹³ m² are measured on *compressed* roast-and-ground beds relevant to espresso [12], and Navarini's 0.7–4 × 10⁻¹³ m² likewise. A tamped espresso puck is roughly 100× less permeable than a loose gravity bed, which is exactly why one needs nine bars and the other needs gravity. See Chapter 12.
+> **A caution on sources.** Corrochano's 2.6 × 10⁻¹⁴ to 3.4 × 10⁻¹³ m² are measured on *compressed* roast-and-ground beds relevant to espresso [12], and Navarini's 0.7–4 × 10⁻¹³ m² likewise. A tamped espresso puck is roughly 100× less permeable than a loose gravity bed, which is exactly why one needs nine bars and the other needs gravity. Those figures do not apply to a pour-over bed.
 
 ---
 
@@ -84,7 +84,7 @@ A factor of 5 for a correlation derived for smooth spheres, applied to angular, 
 3. **Fines lodge in pore throats.** KC assumes fines are distributed as an ordinary component of the packing. In reality they migrate under flow and accumulate at constrictions, where a single particle can close a whole throat — a disproportionate effect (§3.4, Chapter 4).
 4. **Swelling.** Grounds absorb water and expand during the brew, reducing ε over the first minute.
 
-> **Correction notice.** Version 2 claimed KC "misses by 1000×" and used that as evidence for throat-gating. That claim depended on the erroneous permeability value above and is withdrawn. The throat-gating argument survives on its own evidence — the time dependence of clogging, which a static KC calculation cannot produce at all — but it is a factor-of-5 effect, not a factor-of-1000 one.
+> **How big is the throat-gating effect?** It rests on the time dependence of clogging, which a static KC calculation cannot produce at all, and it is a factor-of-5 effect on permeability, not a factor of a thousand.
 
 ### The honest status of k
 
@@ -263,9 +263,9 @@ A brewer's wall is colder than its centre, so the slurry near the wall is more v
 
 ### 3.6.5 Two secondary effects
 
-**Swelling — corrected.** Grounds absorb water and expand, and the earlier draft said a hotter brew swells faster. Hargarten et al. measured this directly by single-particle microscopy at 25 and 80 °C and found **no material temperature dependence of the swelling rate**: 60–80% of the final diameter is reached within 30 s and swelling is complete by about 4 min at both temperatures, with a total diameter increase of ~15% independent of roast degree and initial size [83]. (Swelling itself is contested — Corrochano found none for fine particles [12], and a 2020 "critical examination" attributes the disagreement to initial particle size [86] — but for the medium-coarse particles of a pour-over the 15% figure is the best available.) So swelling contributes to early permeability loss, but temperature does not accelerate it.
+**Swelling.** Grounds absorb water and expand, and it is natural to assume a hotter brew swells faster. Hargarten et al. measured this directly by single-particle microscopy at 25 and 80 °C and found **no material temperature dependence of the swelling rate**: 60–80% of the final diameter is reached within 30 s and swelling is complete by about 4 min at both temperatures, with a total diameter increase of ~15% independent of roast degree and initial size [83]. (Swelling itself is contested — Corrochano found none for fine particles [12], and a 2020 "critical examination" attributes the disagreement to initial particle size [86] — but for the medium-coarse particles of a pour-over the 15% figure is the best available.) So swelling contributes to early permeability loss, but temperature does not accelerate it.
 
-**Wetting erosion — new.** What Hargarten *did* find to be temperature-dependent is erosion: "an increase of the fine particle fraction after wetting… more pronounced with a rise in temperature" [83]. Hot water does not swell the bed faster; it **generates new fines during wetting**. This is a fines source the model had not included — the PSD you sieved dry is not the PSD in the bed after the bloom, and the difference grows with slurry temperature. It links to the deep-bed filtration of §3.4 (more fines to capture), to the fast pool of Chapter 2 (eroded material is 100% fast pool), and to the practitioner observation that very hot brews of fragile light roasts can run muddier than expected. Whether wetting erosion is large enough to matter at pour-over temperatures is not established; it is measurable by sieving the bloomed bed (E4 already sections it) and comparing with the dry PSD at two water temperatures.
+**Wetting erosion.** What Hargarten *did* find to be temperature-dependent is erosion: "an increase of the fine particle fraction after wetting… more pronounced with a rise in temperature" [83]. Hot water does not swell the bed faster; it **generates new fines during wetting**. This is a fines source that is easy to miss — the PSD you sieved dry is not the PSD in the bed after the bloom, and the difference grows with slurry temperature. It links to the deep-bed filtration of §3.4 (more fines to capture), to the fast pool of Chapter 2 (eroded material is 100% fast pool), and to the practitioner observation that very hot brews of fragile light roasts can run muddier than expected. Whether wetting erosion is large enough to matter at pour-over temperatures is not established; it is measurable by sieving the bloomed bed (E4 already sections it) and comparing with the dry PSD at two water temperatures.
 
 **CO₂ release.** Gas solubility falls with temperature, so hotter water drives more vigorous degassing (Chapter 4 §4.4) — more bed disturbance during the bloom, and a larger gas volume to displace before the bed is fully saturated.
 
@@ -357,7 +357,7 @@ It is tempting to say "percolation is a plug-flow reactor, immersion is a stirre
 
 It does **not** buy a large selectivity difference between percolation and immersion. In a reactor analogy, PFR beats CSTR because the reaction rate is concentration-dependent. Here the rate is dominated by the concentration *inside the particle*, which is 10–20× the bulk (Chapter 2 §2.5), so the bulk concentration is a 5–10% correction and the "PFR advantage" on rate is correspondingly small.
 
-This is why the earlier version of this document was wrong to hang a compound-selectivity story on the reactor analogy, and why Liang's ratio-flat equilibrium data killed that story (Chapter 12). **Use the reactor analogy for residence-time and displacement arguments; do not use it for selectivity arguments.**
+This is why a compound-selectivity story cannot be hung on the reactor analogy: Liang's ratio-flat equilibrium data rule it out [1]. **Use the reactor analogy for residence-time and displacement arguments; do not use it for selectivity arguments.**
 
 ---
 
@@ -390,16 +390,16 @@ This is why the earlier version of this document was wrong to hang a compound-se
 - Pe ≈ 30 for a settled 3 cm bed — a good plug-flow reactor, ≈15 tanks in series (Figure 3.3); tracer work shows dispersion grows during a brew [22].
 - Deep-bed filtration predicts fines capture strongest in the upper bed, progressive permeability loss, delayed stalls after disturbance, and a protective role for bed depth (Figure 3.4).
 
-**Mechanics — new in v3.3**
+**Mechanics**
 - **Flow compacts the bed with ~380 Pa, about 37× its own submerged weight** — standard cake-filtration mechanics, observed directly in coffee at espresso pressures [12][85], derived but unmeasured at drip pressures (E19). Head raises compaction as well as flow, so the returns on head are sublinear; deep beds compact their own base harder; stirring a flowing bed destroys a cake that drag built.
 
-**Temperature — new in v3.3**
+**Temperature**
 - On the bed, temperature acts almost entirely through **viscosity**: a 15 °C drop slows flow 16%, one of four independent causes of a decelerating flow curve (falling head, fines, compaction, cooling).
 - **Le ≈ 1500**: a particle equilibrates thermally in 0.75 s against 162 s of mass transfer, so there is never a temperature gradient inside a particle, and the thermal front crosses the bed in ~40 s.
-- **Ra_D ≈ 1.1 against a critical 39.5: thermal convection inside a coffee bed does not occur.** Solutal buoyancy is marginally above onset but moves liquor at 9.5 µm/s — 0.4 mm in a bloom, about 200× slower than a pour. Buoyancy is real and negligible (correcting Chapter 2 §2.4.5).
-- Wall cooling gives the wall region ~12% lower flux, slightly opposing a leaky cone's edge bias. Swelling is *not* temperature-dependent [83]; **wetting erosion is** — hot water generates new fines during the bloom, a fines source the model previously lacked.
+- **Ra_D ≈ 1.1 against a critical 39.5: thermal convection inside a coffee bed does not occur.** Solutal buoyancy is marginally above onset but moves liquor at 9.5 µm/s — 0.4 mm in a bloom, about 200× slower than a pour. Buoyancy is real and negligible.
+- Wall cooling gives the wall region ~12% lower flux, slightly opposing a leaky cone's edge bias. Swelling is *not* temperature-dependent [83]; **wetting erosion is** — hot water generates new fines during the bloom, a fines source a dry sieve analysis does not show.
 
-**Flow regimes — new in v3.3**
+**Flow regimes**
 - Immersion: Pe = 0, 10 Pa, no filtering, no displacement, fines to the cup — it cannot clog and it cannot clarify.
 - Percolation: reactor, filter, compacted structure and displacement column at once, all evolving; it cleans its own output at a rate ∝ exp(−λx), which is why a finer bed in a zero-bypass brewer can be *less* astringent.
 - Hybrid: the immersion regime then the percolation regime with a discontinuity — every suspended fine reaches the paper at once, stress jumps 10 → 380 Pa, displacement gets one pass, and a leaky wall does its maximum damage because the head is at its highest for the whole drain (E16, untested).

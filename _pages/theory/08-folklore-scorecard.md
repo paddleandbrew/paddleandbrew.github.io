@@ -21,7 +21,7 @@ Verdicts: **Supported** (mechanism and claim both hold), **Right effect, wrong m
 |---|---|---|
 | "Bloom to let the CO₂ out" | **Supported** | A 20 g light-roast dose holds ~70 mL of gas after grinding losses [14][15] — more than the bloom water. Gas blocks pores, resists flow, and lifts fines (Ch. 4 §4.4) |
 | "Longer bloom extracts more" | **Bounded** | Interstitial water at a local ratio of ~2.5 saturates within ~30 s (Ch. 2 §2.5). Beyond that you are degassing and losing heat |
-| "Stir or swirl the bloom" | **Supported** (revised) | The fast pool is film- and saturation-limited; an unstirred bloom is a saturated layer. This is genuine mass transfer, not just wetting (Ch. 2 §2.4) |
+| "Stir or swirl the bloom" | **Supported** | The fast pool is film- and saturation-limited; an unstirred bloom is a saturated layer. This is genuine mass transfer, not just wetting (Ch. 2 §2.4) |
 | "Fresh coffee is harder to brew evenly" | **Supported** | Dark roasts hold twice the CO₂ of light [14]; gas blocks wetting, and staggered wetting is the same defect as a wide PSD |
 | "Bloom with 2–3× the dose in water" | **Supported** | Retention is ~2.5 g/g [1]. The wetting front reaches the paper at roughly 1–2× (Ch. 4 §4.1b), so 2× already wets the bed through; 3× passes a few grams and leaves the bed holding about what it will hold at the end; much more starts the brew proper |
 
