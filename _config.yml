@@ -145,6 +145,12 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # The extraction theory: the `single` layout plus the alpha-release notice
+  # (_layouts/theory.html).
+  - scope:
+      path: "_pages/theory"
+    values:
+      layout: theory
       read_time: true
       comments: false
       share: true
@@ -158,3 +164,9 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # The extraction theory: the `single` layout plus the alpha-release notice
+  # (_layouts/theory.html).
+  - scope:
+      path: "_pages/theory"
+    values:
+      layout: theory

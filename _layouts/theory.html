@@ -1,0 +1,9 @@
+---
+layout: single
+---
+{% comment %}
+  Every page under _pages/theory/ gets this layout from `defaults` in _config.yml. It is the
+  theme's `single` layout with the alpha-release notice placed above the chapter text.
+{% endcomment %}
+{% include theory-alpha-banner.html %}
+{{ content }}

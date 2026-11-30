@@ -23,7 +23,9 @@ published to GitHub Pages by `.github/workflows/pages.yml`.
 | `_posts/`                  | Research notes and write-ups                                        |
 | `_pages/theory/`           | The extraction theory, one page per chapter, served under `/theory/` |
 | `theory/fig/`              | Its figures                                                         |
-| `_includes/`               | Local overrides of theme includes                                   |
+| `_layouts/theory.html`     | The theory pages' layout: the theme's `single` plus the alpha notice |
+| `_includes/`               | Local overrides of theme includes, and the alpha notice             |
+| `.github/ISSUE_TEMPLATE/`  | The form readers use to report a problem in the theory              |
 | `brew-simulator/`          | **Generated — do not edit.** See below.                             |
 
 ## The brew-simulator app
@@ -48,6 +50,25 @@ The root `.nojekyll` file is written by the simulator's deploy job. It has no
 effect now that the site is published from a workflow rather than straight from
 the branch, and the workflow writes its own `_site/.nojekyll` so the published
 artifact is never post-processed.
+
+## The theory is an alpha, and an agent reads its issues
+
+Every page under `/theory/` carries an alpha-release notice
+(`_includes/theory-alpha-banner.html`) that links to this repository's issue form.
+To retire the notice, delete the `_pages/theory` entry under `defaults` in
+`_config.yml`.
+
+`.github/workflows/theory-issue-agent.yml` runs a Claude agent whenever an issue
+is opened or commented on. It replies on the issue with an assessment and, when
+the report is about the theory and the fix is clear, corrects the chapters,
+checks the rest of the book for the same problem and opens a pull request from
+`theory-agent/issue-N`. It never writes to `main`: a person merges. The agent
+itself has file tools only; the workflow's own steps read the issue, commit,
+and post, and they publish nothing outside `_pages/theory/` and `theory/fig/`.
+
+It needs, once: the repository secret `ANTHROPIC_API_KEY`, and *Settings →
+Actions → General → Allow GitHub Actions to create and approve pull requests*.
+Label an issue `no-agent` to keep the agent out of it.
 
 ## Publishing
 
