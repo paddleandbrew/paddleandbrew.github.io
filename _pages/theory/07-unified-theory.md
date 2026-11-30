@@ -28,7 +28,7 @@ Every clause is a chapter, and every clause names a mechanism that has been chec
 | "minus the retained liquor" | 4 | 2.48 g/g; displacement washing | Liang [1]; Ogata–Banks solution |
 | "sink geometry decides which coffee gets washed" | 5 | λ_w, β_b; parallel-column cone model | Gagné bypass [33]; taped-waves null [53]; Neo/Alpha reports [43–47] |
 | "how much water never touches coffee" | 5 | Q_bypass ∝ P h² k_p,eff | Gagné filter flows [35] |
-| "flow compacts and filters it" | 3 | 380 Pa drag; deep-bed filtration | Corrochano consolidation [12]; Ellero–Navarini migration [53] |
+| "flow compacts and filters it" | 3 | 380 Pa drag; deep-bed filtration | Corrochano consolidation [12]; Ellero–Navarini migration [103] |
 | "a paper that stops most colloids under gravity and few under pressure" | 4, 5 | paper vs bed resistance; espresso emulsion | Gagné [35]; Illy & Navarini [92] |
 
 ---
@@ -65,6 +65,8 @@ Every variable a brewer can change acts through one or more of exactly six chann
 
 **Levers.** PSD width; wetting completeness at the bloom (staggered wetting is the same defect as a wide PSD, Chapter 4 §4.4); **wall leakiness × head** (Chapter 5 §5.2), where head is set by the **pour number Π = pour rate / drain rate** (Chapter 4 §4.3b) — a variable no recipe states; bed shape; channeling seeded by **jet impact** (a gooseneck stream is ~800 Pa on a few mm² against a milli-pascal Shields threshold); bypass; wall cooling (Chapter 3 §3.6.4).
 
+**An amplifier this theory does not model.** Every lever above *seeds* non-uniform flow. Lee, Smith & Arshad show that a seed can grow by itself: in a model with two parallel paths through the bed, the path that starts slightly more porous carries more water, loses soluble solid faster, and so becomes more porous still, until it is completely extracted while the other is not [105]. Their model gives "a decreasing extraction with decreasing grind size" below a critical grind — the turnover Cameron et al. measured in espresso [10] — from dissolution and flow alone, with no fines moving and no clogging. This document's account of what goes wrong at fine grinds runs through fines captured in the bed (Chapter 3 §3.4). The two explanations compete, and nothing here separates them. **[conjecture]** In a gravity bed the feedback may be weaker, since the driving pressure is some three orders of magnitude lower (Chapter 4 §4.6.2) and the bed is looser to begin with. But it has not been worked out for one, and it predicts something the levers above do not: the ring-versus-core difference in a sectioned spent bed (E5) should *widen* through the brew rather than hold steady.
+
 **Signature.** Two brews at identical EY can differ here, and this is where the brewer's geometry does most of its work. High variance reads as "thin but bitter," "harsh but weak."
 
 **What you would measure.** Ring-versus-core extraction from a sectioned spent bed (E5); spent-bed flatness; brew-to-brew EY variance.
@@ -88,6 +90,8 @@ Every variable a brewer can change acts through one or more of exactly six chann
 **Signature.** Turbidity. Perceived body and a particular dry astringency travel with this channel, and it is the one most likely to be confounded with EY in an uncontrolled comparison.
 
 **This channel is why TDS and EY are not a sufficient statistic for the cup.** Two brews can match on beverage mass and TDS — hence on nominal EY — and still differ clearly, if one carries more colloid or stranded more of its dose out of the flow path (Chapter 9 §9.8.4b, and fact 16 in Chapter 1). Any comparison that matches only on EY is therefore incomplete; matching on **turbidity** as well is what makes a matched-EY result interpretable, and it is why the decisive experiments in Chapter 11 specify both.
+
+**Passengers, or not.** This chapter treats colloidal and high-molecular-weight material as cargo: it adds turbidity, body and astringency, and otherwise travels with the liquor. The flavour chemistry literature says part of it is chemically active. Coffee melanoidins react with the odour-active thiols that carry much of the roasty aroma, and the reaction is a named cause of the aroma going stale in the cup [106]; later NMR work follows the binding of individual odorants to melanoidins directly [107]. Both are read here as titles and bibliographic records only, so the size of the effect in a filter brew is not something this chapter can state. If it is appreciable, a brew carrying more of this fraction differs in aroma and not only in texture, Channels D and E are coupled more tightly than §7.3 allows, and matching two brews on turbidity (E6) no longer isolates what it was meant to.
 
 **What you would measure.** Turbidity; sieved fines by bed layer (E4); **stranded dry mass** scraped from the wall band and surface cap (E20) — the measurement that converts nominal EY into participating-dose EY.
 

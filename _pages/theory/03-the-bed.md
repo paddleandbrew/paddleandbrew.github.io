@@ -142,7 +142,7 @@ Here c is suspended fines concentration, s is retained concentration, **λ is th
 
 ### Evidence that fines actually move this way in coffee
 
-Ellero & Navarini's mesoscopic espresso model includes, as an observed input, "reversible migration of small coffee particles in the direction of water flow" alongside progressive swelling [53]. Post-extraction micro-CT of espresso beds finds a porosity profile that *decreases from the outlet toward the inlet* — the upper bed ends up denser [84] — which is the deposition signature the filtration model predicts (the authors reach it through a pressure-dependent erosion model; the two are not exclusive). And a practitioner regularity fits the same picture: the "high and dry" ring and the paper-blinding stall both involve fines that started somewhere else in the bed.
+Ellero & Navarini's mesoscopic espresso model includes, as an observed input, "reversible migration of small coffee particles in the direction of water flow" alongside progressive swelling [103]. Post-extraction micro-CT of espresso beds finds a porosity profile that *decreases from the outlet toward the inlet* — the upper bed ends up denser [84] — which is the deposition signature the filtration model predicts (the authors reach it through a pressure-dependent erosion model; the two are not exclusive). And a practitioner regularity fits the same picture: the "high and dry" ring and the paper-blinding stall both involve fines that started somewhere else in the bed.
 
 ### What it predicts for coffee, qualitatively
 

@@ -26,7 +26,11 @@ The assumptions this document leans on hardest, in rough order of how likely eac
 
 **The split of the locked pool, and φ(roast).** The identity of the body-giving material is now cited rather than inferred [75][76][77], but the partition between the size-excluded (fracture-released) and insoluble (roast-released) sub-pools is not measured for any coffee; E2 at two roasts is the test. **The wall-matrix solubilization rate** — the third release mechanism — has no kinetic model here at all; it is asserted to be slow and roast-dependent, which is what the polysaccharide literature implies, but nobody has fitted it.
 
-**Colloids treated as passengers.** If colloids actively carry adsorbed flavour compounds rather than merely contributing turbidity and mouthfeel, then Channels D and E couple more tightly than Chapter 7 implies, and E6's turbidity-matching becomes harder to interpret.
+**Disturbance after the bloom counted only as a cost.** Chapter 4 §4.3b tells the reader to keep the bed still once the bloom is over. Park, Young & Mathijssen measured extraction rising with jet-driven mixing [104]. The mechanics agree; the valuation does not, and only one side has a published measurement. E21 with turbidity and a sectioned bed is the test.
+
+**No feedback between flow and dissolution.** Chapter 7's Channel C lists what seeds uneven flow and nothing that amplifies it. Lee, Smith & Arshad's two-path model does, and explains the fine-grind fall in extraction without fines [105], in competition with the filtration account of Chapter 3 §3.4. Whether the feedback matters at gravity pressures is not known. E5 sectioned at two brew times would show it.
+
+**Colloids treated as passengers.** Melanoidins are now known to bind aroma compounds [106][107], so this is no longer only a hypothetical. If colloids actively carry adsorbed flavour compounds rather than merely contributing turbidity and mouthfeel, then Channels D and E couple more tightly than Chapter 7 implies, and E6's turbidity-matching becomes harder to interpret.
 
 **The Frost basket reinterpretation.** Chapter 5 §5.11 explains the measured flat-versus-cone TDS difference [48] as a **wetting-coverage** effect — a spray head fully wets a funnel but incompletely wets a wide flat basket's perimeter. That is **[conjecture]**; the study did not report wetting data, and I have no access to it.
 

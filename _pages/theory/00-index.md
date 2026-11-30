@@ -29,7 +29,7 @@ Each chapter is a standalone page that explains its concepts rather than gesturi
 | [10](/theory/10-control-map/) | Control map | Cup targets → channels → actions; protocols per brewer class |
 | [11](/theory/11-experimental-program/) | Experiments | SOPs, statistics, E1–E17 in full, run order |
 | [12](/theory/12-open-weaknesses/) | Where the model is weakest | The assumptions most likely to be wrong, and the experiment that tests each |
-| [13](/theory/13-bibliography/) | Bibliography | 102 sources, grouped, with what each one contributes |
+| [13](/theory/13-bibliography/) | Bibliography | 107 sources, grouped, with what each one contributes |
 
 ### Conventions used throughout
 
